@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
-## AIM:
+### DATE: 5/12/26
+## AIM:To simulate the Pre Processing for 3D printing.
 ### To simulate the Pre Processing for 3D printing.
 
 ## REQUIREMENTS:
@@ -39,14 +39,15 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+<img width="1090" height="652" alt="Screenshot 2026-12-05 155105" src="https://github.com/user-attachments/assets/6e4dae1f-1480-4361-9a9a-8672170383af" />
 
-## Output:
 
-### Name:
-### Register Number:
+<img width="1105" height="581" alt="Screenshot 2026-12-05 155027" src="https://github.com/user-attachments/assets/02eec087-68d6-4b12-aebe-a3df792c7998" />
+<img width="1087" height="590" alt="Screenshot 2026-12-05 155127" src="https://github.com/user-attachments/assets/b43bec42-e4c0-422c-8640-f61bc06bb037" />
+
+
+### Name: Harshitha Thulasi Raman
+### Register Number: 26009876
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.

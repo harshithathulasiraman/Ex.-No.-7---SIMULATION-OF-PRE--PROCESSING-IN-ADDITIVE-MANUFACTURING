@@ -39,11 +39,7 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-<img width="1090" height="652" alt="Screenshot 2026-12-05 155105" src="https://github.com/user-attachments/assets/6e4dae1f-1480-4361-9a9a-8672170383af" />
-
-
-<img width="1105" height="581" alt="Screenshot 2026-12-05 155027" src="https://github.com/user-attachments/assets/02eec087-68d6-4b12-aebe-a3df792c7998" />
-<img width="1087" height="590" alt="Screenshot 2026-12-05 155127" src="https://github.com/user-attachments/assets/b43bec42-e4c0-422c-8640-f61bc06bb037" />
+<img width="1848" height="692" alt="Screenshot 2026-12-05 160057" src="https://github.com/user-attachments/assets/0e43d8b7-08a6-4397-a0a7-51c685542cad" />
 
 
 ### Name: Harshitha Thulasi Raman
